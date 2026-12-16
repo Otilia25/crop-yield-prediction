@@ -1,0 +1,9 @@
+{
+    "supported_crops": [
+        "Soy Bean",
+        "Groundnut"
+    ],
+    "yield_unit": "tonnes per hectare",
+    "area_unit": "hectares",
+    "season": "2025/2026"
+}
